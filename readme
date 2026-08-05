@@ -1,0 +1,147 @@
+# JavaScript Calculator
+
+## Project Description
+
+The **JavaScript Calculator** is a simple application that performs the four basic arithmetic operations: addition, subtraction, multiplication, and division. In addition to calculating results, the application records every operation performed and displays a complete history of calculations.
+
+This project was developed as part of a JavaScript programming lab to demonstrate the use of functions, arrays, objects, and clean coding practices.
+
+---
+
+## Learning Objectives
+
+This project demonstrates how to:
+
+* Create reusable JavaScript functions.
+* Perform basic arithmetic operations.
+* Store data using arrays and objects.
+* Track and display calculation history.
+* Handle invalid operations, such as division by zero.
+* Write readable, modular, and maintainable JavaScript code.
+
+---
+
+## Features
+
+* ➕ Addition
+* ➖ Subtraction
+* ✖️ Multiplication
+* ➗ Division
+* 📝 Automatic calculation history
+* ⚠️ Division-by-zero error handling
+* 📋 Console-based output
+
+---
+
+## Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript (ES6)
+
+---
+
+## Project Structure
+
+```text
+javascript-calculator/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+---
+
+## Installation
+
+1. Clone this repository.
+
+```bash
+git clone https://github.com/RozelineGitau/javascript-calculator.git
+```
+
+2. Navigate into the project directory.
+
+```bash
+cd javascript-calculator
+```
+
+3. Open **index.html** in your preferred web browser.
+
+---
+
+## Usage
+
+When the application loads, it executes several sample calculations and stores each result in the calculation history.
+
+Open your browser's developer console to view the output.
+
+Example:
+
+```text
+Addition: 20
+Subtraction: 15
+Multiplication: 36
+Division: 9
+
+===== CALCULATION HISTORY =====
+
+1. Addition: 12 and 8 = 20
+2. Subtraction: 20 and 5 = 15
+3. Multiplication: 9 and 4 = 36
+4. Division: 45 and 5 = 9
+5. Division: 8 and 0 = Error: Cannot divide by zero.
+```
+
+---
+
+## How It Works
+
+The application is organized into small, reusable functions:
+
+* `add()` – Adds two numbers.
+* `subtract()` – Subtracts one number from another.
+* `multiply()` – Multiplies two numbers.
+* `divide()` – Divides two numbers while checking for division by zero.
+* `saveCalculation()` – Stores every calculation in the history array.
+* `displayHistory()` – Displays all recorded calculations in the console.
+
+Each calculation is saved as an object containing:
+
+* Operation performed
+* First number
+* Second number
+* Result
+
+---
+
+## Error Handling
+
+The calculator validates division operations by checking whether the divisor is zero.
+
+Instead of crashing, the application displays a descriptive error message and records the failed calculation in the history.
+
+---
+
+## Future Improvements
+
+Potential enhancements include:
+
+* Interactive graphical user interface
+* Calculator buttons
+* Keyboard support
+* Clear history feature
+* Scientific calculator functions
+* Memory operations (M+, M-, MR, MC)
+* Export calculation history
+
+---
+
+## Author
+
+**Rozeline Gitau**
+
+GitHub: https://github.com/RozelineGitau
+
